@@ -1,0 +1,104 @@
+.profile-page {
+  padding-top: 2rem;
+  padding-bottom: 3rem;
+}
+
+.profile-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+}
+
+.profile-info h1 {
+  font-size: 2rem;
+  margin-bottom: 0.25rem;
+}
+
+.logout-btn {
+  background: var(--bg-surface);
+  color: var(--danger-color);
+  border: 1px solid var(--border-color);
+}
+
+.logout-btn:hover {
+  background: rgba(163, 45, 45, 0.1);
+  border-color: var(--danger-color);
+}
+
+.history-section {
+  padding: 1.5rem;
+}
+
+.history-title {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 1.5rem;
+  font-size: 1.5rem;
+}
+
+.history-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.history-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem;
+  background: var(--bg-color);
+  border-radius: 8px;
+  border: 1px solid var(--border-color);
+}
+
+.history-item-left h4 {
+  font-size: 1.1rem;
+  margin-bottom: 0.25rem;
+}
+
+.history-item-left p {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+}
+
+.history-item-right {
+  text-align: right;
+}
+
+.history-item-right h3 {
+  font-size: 1.25rem;
+  color: var(--primary-color);
+  margin-bottom: 0.25rem;
+}
+
+.status-badge {
+  display: inline-block;
+  padding: 0.25rem 0.75rem;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-transform: capitalize;
+}
+
+.status-completed {
+  background: rgba(29, 158, 117, 0.15);
+  color: var(--accent-color);
+}
+
+.status-pending {
+  background: rgba(186, 117, 23, 0.15);
+  color: var(--secondary-color);
+}
+
+.empty-history {
+  text-align: center;
+  padding: 3rem 1rem;
+  color: var(--text-muted);
+}
+
+.empty-history p {
+  margin-bottom: 1.5rem;
+}
